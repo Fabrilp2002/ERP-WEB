@@ -30,4 +30,4 @@ numpy==2.2.2
 
 # Cloud-native (NUEVO en v5)
 supabase==2.30.0     # Storage SDK (adjuntos + logos)
-resend==2.30.1        # email transaccional (reset password, invitaciones)
+resend==2.32.2        # email transaccional (reset password, invitaciones)
